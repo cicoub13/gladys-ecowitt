@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [1.1.4] - 2026-11-30
+
+### Changed
+
+- Maintenance release: dependency and build updates, no functional change.
+
 ## [1.1.3] - 2026-10-28
 
 ### Changed
